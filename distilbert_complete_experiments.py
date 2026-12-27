@@ -1098,7 +1098,6 @@ else:
                     z.write(path, path.relative_to(ROOT))
     print("Archive:", archive)
     print("Final models:", ROOT / "runs")
-    print("Send me summary_mean_sd.csv, condition_plan.csv, data_audit.json, trigger_audit.json and truncation.csv for review.")
-
+   
 from google.colab import files
 files.download(str(ROOT / "results_archive.zip"))
